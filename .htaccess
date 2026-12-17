@@ -1,0 +1,6 @@
+DirectoryIndex portafolio.php index.php
+
+<Files .env>
+    Order allow,deny
+    Deny from all
+</Files>

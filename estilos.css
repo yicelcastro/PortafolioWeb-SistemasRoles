@@ -1,0 +1,251 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+:root {
+    --bg-principal: #0f172a;
+    --bg-tarjeta: #1e293b;
+    --bg-input: #0f172a;
+    --texto-principal: #f8fafc;
+    --texto-secundario: #94a3b8;
+    --acento: #38bdf8;
+    --acento-hover: #0284c7;
+    --verde: #10b981;
+    --verde-hover: #059669;
+    --rojo: #ef4444;
+    --rojo-hover: #dc2626;
+    --amarillo: #f59e0b;
+    --borde: #334155;
+}
+
+* {
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    margin: 0;
+    background: var(--bg-principal);
+    color: var(--texto-principal);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.contenedor {
+    background: var(--bg-tarjeta);
+    padding: 32px;
+    border-radius: 14px;
+    border: 1px solid var(--borde);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+    width: 100%;
+    max-width: 440px;
+}
+
+.contenedor-panel {
+    max-width: 1120px;
+}
+
+h2, h3 {
+    margin-top: 0;
+    color: var(--texto-principal);
+}
+
+h2 { text-align: center; font-weight: 600; }
+h2 span { color: var(--acento); }
+
+label {
+    display: block;
+    margin-top: 12px;
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--texto-secundario);
+}
+
+input, select {
+    width: 100%;
+    padding: 10px 12px;
+    margin-top: 6px;
+    background: var(--bg-input);
+    color: var(--texto-principal);
+    border: 1px solid var(--borde);
+    border-radius: 8px;
+    font-size: 14px;
+    outline: none;
+}
+
+input:focus, select:focus { border-color: var(--acento); }
+
+button, .btn {
+    padding: 10px 16px;
+    margin-top: 18px;
+    border: none;
+    border-radius: 8px;
+    background: var(--acento);
+    color: #0f172a;
+    font-weight: 600;
+    font-size: 14px;
+    cursor: pointer;
+    text-align: center;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+.btn-full { width: 100%; }
+button:hover, .btn:hover { background: var(--acento-hover); color: #fff; }
+
+.btn-verde { background: var(--verde); color: #fff; }
+.btn-verde:hover { background: var(--verde-hover); }
+
+.btn-rojo { background: var(--rojo); color: #fff; }
+.btn-rojo:hover { background: var(--rojo-hover); }
+
+.btn-amarillo { background: var(--amarillo); color: #0f172a; }
+.btn-amarillo:hover { background: #d97706; color: #fff; }
+
+.btn-sm { padding: 6px 12px; font-size: 12px; margin-top: 0; }
+
+.enlace {
+    display: block;
+    text-align: center;
+    margin-top: 16px;
+    color: var(--acento);
+    text-decoration: none;
+    font-size: 13px;
+}
+.enlace:hover { text-decoration: underline; }
+
+.alerta {
+    background: rgba(239, 68, 68, 0.15);
+    border: 1px solid var(--rojo);
+    color: #fca5a5;
+    padding: 12px;
+    border-radius: 8px;
+    margin-bottom: 16px;
+    text-align: center;
+    font-size: 13px;
+}
+
+.alerta-warning {
+    background: rgba(245, 158, 11, 0.15);
+    border: 1px solid var(--amarillo);
+    color: #fcd34d;
+    padding: 12px;
+    border-radius: 8px;
+    margin-bottom: 16px;
+    text-align: center;
+    font-size: 13px;
+}
+
+.exito {
+    background: rgba(16, 185, 129, 0.15);
+    border: 1px solid var(--verde);
+    color: #6ee7b7;
+    padding: 12px;
+    border-radius: 8px;
+    margin-bottom: 16px;
+    text-align: center;
+    font-size: 13px;
+}
+
+.barra-superior {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+    border-bottom: 1px solid var(--borde);
+    padding-bottom: 15px;
+}
+
+.barra-acciones { display: flex; flex-wrap: wrap; gap: 8px; }
+
+.tabla-responsive { overflow-x: auto; }
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 12px;
+    font-size: 14px;
+}
+
+th, td {
+    border-bottom: 1px solid var(--borde);
+    padding: 12px 10px;
+    text-align: left;
+    vertical-align: middle;
+}
+
+th {
+    background: rgba(15, 23, 42, 0.75);
+    color: var(--acento);
+    font-weight: 600;
+}
+
+tr:hover { background: rgba(255, 255, 255, 0.03); }
+
+/* Interruptor Switch Real (Activo / Inactivo) */
+.switch-toggle {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.switch-pista {
+    width: 44px;
+    height: 24px;
+    background: var(--rojo);
+    border-radius: 999px;
+    position: relative;
+    transition: background 0.25s;
+}
+
+.switch-toggle.es-activo .switch-pista {
+    background: var(--verde);
+}
+
+.switch-bolita {
+    width: 18px;
+    height: 18px;
+    background: #fff;
+    border-radius: 50%;
+    position: absolute;
+    top: 3px;
+    left: 3px;
+    transition: transform 0.25s;
+}
+
+.switch-toggle.es-activo .switch-bolita {
+    transform: translateX(20px);
+}
+
+.switch-texto {
+    font-size: 12px;
+    font-weight: 600;
+    color: #fca5a5;
+}
+
+.switch-toggle.es-activo .switch-texto {
+    color: #6ee7b7;
+}
+
+.caja-form-admin {
+    background: rgba(15, 23, 42, 0.65);
+    border: 1px solid var(--borde);
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 22px;
+}
+
+.grid-form {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 12px;
+}
